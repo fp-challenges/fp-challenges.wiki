@@ -103,3 +103,7 @@ exports.default = function(items, categories) {
 ```
 
 So, what happens here? first, we use lodash's `groupBy` function to organize them by their category. This is essentially a map of categoryName -> [items] (ex: `'Horror': [{ title: 'One' }, ...]`). Next, we go through each category and see if it exists in our grouping. If it does, we take the 1st element from the list. If we already found an answer, we use that. Lastly, if we didn't find anything in our search, we select the 1st item in the items list.
+
+Have another answer? Send it along to us! And be sure to check out our other challenges.
+
+Thanks!
