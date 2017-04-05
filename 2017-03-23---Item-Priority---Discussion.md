@@ -32,7 +32,7 @@ This works. It's the rough equivalent of performing two `for (...)` loops. From 
 
 ## Second Solution - Look for first important categories, then the corresponding item.
 
-Similar solutions submitted by @oddmage and @bmatto.
+Similar solutions submitted by [@oddmage](https://github.com/oddmage) and [@bmatto](https://github.com/bmatto).
 
 ```
 const R = require('ramda');
@@ -63,7 +63,7 @@ This is interesting for two reasons:
 
 ## Third Solution - Sort out the highest matching category
 
-Submitted by @rakis.
+Submitted by [@rakis](https://github.com/rakis).
 
 ```
 const R = require('ramda');
@@ -85,7 +85,7 @@ This solution takes the approach of attempting to sort the items by category ord
 
 ## Fourth Solution - Group Items via Category
 
-Submitted by @pseudoramble.
+Submitted by [@pseudoramble](https://github.com/pseudoramble).
 
 ```
 const _ = require('lodash');
